@@ -25,6 +25,3 @@ if st.button("Calculate my BMI"):
     m1.metric("BMI", f"{bmi:.1f}")
     m2.metric("Category", category)
     st.info(f"💡 Tip: {tip}")
-git add -A
-git commit -m "Session 1: BMI calculator"
-git push
